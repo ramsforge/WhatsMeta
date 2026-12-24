@@ -2,7 +2,7 @@
 
 All notable releases of **WhatsMeta** are documented here.
 
-## v0.1.0 — Initial Public Release
+## v0.1.0 - Initial Public Release
 
 ### Highlights
 - **Native Windows 10/11 Forensic Utility**: Dark charcoal desktop interface built with Tauri v2, Rust, React, and Tailwind CSS, featuring a seamless frameless title bar, window edge resize/snap handles, file queue sidebar, live image preview, and property inspector.
