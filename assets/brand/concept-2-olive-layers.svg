@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <!-- Concept 2: Offset Registration Layers (Warm Ivory + Deep Olive + Muted Sage) -->
+  <!-- Underlying metadata plate (Warm Ivory, offset top-left) -->
+  <rect x="16" y="16" width="144" height="176" fill="#DDD5C3" />
+  <!-- Exposed image artifact plate (Deep Olive, offset bottom-right) -->
+  <rect x="80" y="64" width="160" height="176" fill="#374236" />
+  <!-- Deliberate geometric crop L-brackets + muted sage core inside front plate -->
+  <path d="M96 80H144V96H112V128H96V80Z" fill="#EFEAE0" />
+  <path d="M224 160H176V144H208V112H224V160Z" fill="#EFEAE0" />
+  <rect x="136" y="104" width="48" height="32" fill="#81927B" />
+  <!-- Two horizontal metadata datum bars at bottom of front plate -->
+  <rect x="96" y="176" width="112" height="16" fill="#EFEAE0" />
+  <rect x="96" y="208" width="80" height="16" fill="#81927B" />
+</svg>

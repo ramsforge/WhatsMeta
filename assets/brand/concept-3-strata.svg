@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <!-- Concept 3: Cross-Section Artifact Seal (Muted Stone-Taupe + Deep Graphite + Warm Ivory + Terracotta) -->
+  <!-- Top zone: Muted warm stone artifact head with stepped architectural shoulder -->
+  <path d="M32 32H176V64H224V120H32V32Z" fill="#8E8577" />
+  <!-- Warm ivory inspection aperture + terracotta core block -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M56 52H116V104H56V52ZM72 68V88H100V68H72Z" fill="#F2EDE4" />
+  <rect x="78" y="72" width="16" height="12" fill="#B55D45" />
+  <!-- Upper metadata key mark -->
+  <rect x="136" y="72" width="64" height="16" fill="#F2EDE4" />
+
+  <!-- Deliberate negative-space cross-section gap (y=120..136) -->
+
+  <!-- Bottom zone: Deep warm graphite artifact base -->
+  <rect x="32" y="136" width="192" height="88" fill="#323335" />
+  <!-- Terracotta tag marker + Warm ivory structured metadata bars -->
+  <rect x="56" y="158" width="24" height="16" fill="#B55D45" />
+  <rect x="92" y="158" width="108" height="16" fill="#F2EDE4" />
+  <rect x="56" y="188" width="112" height="16" fill="#C7BEB0" />
+</svg>

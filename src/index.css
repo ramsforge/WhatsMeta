@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --win-bg-canvas: #191919;
+  --win-bg-chrome: #202020;
+  --win-bg-surface: #272727;
+  --win-bg-hover: #2f2f2f;
+  --win-bg-selected: #353535;
+  --win-border: #323232;
+  --win-border-subtle: #292929;
+  --win-accent: #0078d4;
+  --win-accent-hover: #1984d8;
+  --win-accent-indicator: #60cdff;
+  --win-text-primary: #f3f3f3;
+  --win-text-secondary: #c8c8c8;
+  --win-text-muted: #969696;
+}
+
+body {
+  background-color: var(--win-bg-canvas);
+  color: var(--win-text-primary);
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  overflow: hidden;
+}
+
+.font-mono-tech {
+  font-family: "Cascadia Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+}
+
+/* Native Windows 11-style slim scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1b1b1b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f3f;
+  border: 2px solid #1b1b1b;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}

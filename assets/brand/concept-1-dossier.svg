@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <!-- Concept 1: Monolith Dossier (Warm Stone + Deep Graphite + Warm Ivory + Muted Terracotta) -->
+  <!-- Exact 16px-grid chamfered stone artifact slab -->
+  <path d="M32 16H160L208 64V224H32V16Z" fill="#CFC6B6" />
+  <!-- Recessed dark graphite image-aperture plate -->
+  <rect x="64" y="64" width="112" height="64" fill="#2D2F31" />
+  <!-- Warm ivory datum slice + muted terracotta focal index inside the graphite plate -->
+  <rect x="80" y="80" width="48" height="32" fill="#EFEAE0" />
+  <rect x="144" y="80" width="16" height="32" fill="#B55D45" />
+  <!-- Structured metadata datum strata below -->
+  <rect x="64" y="144" width="112" height="16" fill="#2D2F31" />
+  <rect x="64" y="176" width="80" height="16" fill="#2D2F31" />
+  <rect x="160" y="176" width="16" height="16" fill="#B55D45" />
+</svg>

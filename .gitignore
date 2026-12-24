@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/resources/exiftool/
+installer/node_modules/
+installer/dist/
+installer/src-tauri/target/
+installer/src-tauri/gen/
+installer/src-tauri/payload/
+*.tsbuildinfo
+*.bak
